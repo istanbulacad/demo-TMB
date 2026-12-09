@@ -168,16 +168,24 @@ export default function TesMinatQuizPage() {
       });
 
       const contentType = response.headers.get("content-type") || "";
-      if (!contentType.includes("application/json")) {
+      const responseText = await response.text();
+      let data;
+      try {
+        data = responseText ? JSON.parse(responseText) : null;
+      } catch {
         throw new Error(
-          `Endpoint /api/analyze tidak mengembalikan JSON (status ${response.status}). Pastikan dev server frontend sudah di-restart.`
+          `Server analisis mengembalikan respons tidak valid (status ${response.status}). Periksa log Vercel dan environment variable GOOGLE_GENERATIVE_AI_API_KEY.`
         );
       }
 
-      const data = await response.json();
-
       if (!response.ok) {
-        throw new Error(data.error || "Gagal menganalisis hasil tes.");
+        throw new Error(
+          data?.error || `Analisis gagal di server (status ${response.status}).`
+        );
+      }
+
+      if (!contentType.includes("application/json") || !data) {
+        throw new Error("Server analisis tidak mengembalikan data JSON yang lengkap.");
       }
 
       const storedPayload = {
