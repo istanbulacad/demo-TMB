@@ -3,108 +3,1000 @@
     "name": "Teknik Informatika / Ilmu Komputer",
     "category": "Teknologi & Rekayasa",
     "riasec_code": "I-R-C",
-    "key_subjects": ["Algoritma & Struktur Data", "Matematika Diskrit", "Sistem Operasi", "Basis Data", "Kecerdasan Buatan"],
+    "key_subjects": [
+      "Algoritma & Struktur Data",
+      "Matematika Diskrit",
+      "Sistem Operasi",
+      "Basis Data",
+      "Kecerdasan Buatan"
+    ],
     "ideal_for": "Siswa yang suka memecahkan teka-teki logika, membangun sistem digital, dan nyaman belajar mandiri di depan komputer.",
     "red_flags": "Tidak cocok jika sangat membenci matematika logika, debugging kode berjam-jam, atau duduk lama menghadapi error teknis.",
-    "career_prospects": ["Software Engineer", "Data Scientist", "AI/ML Engineer", "Cloud Architect"]
+    "career_prospects": [
+      "Software Engineer",
+      "Data Scientist",
+      "AI/ML Engineer",
+      "Cloud Architect"
+    ]
   },
   {
     "name": "Sistem Informasi",
     "category": "Teknologi & Bisnis",
     "riasec_code": "I-E-C",
-    "key_subjects": ["Analisis & Perancangan Sistem", "Manajemen Proyek TI", "Basis Data", "Enterprise Resource Planning", "UI/UX"],
+    "key_subjects": [
+      "Analisis & Perancangan Sistem",
+      "Manajemen Proyek TI",
+      "Basis Data",
+      "Enterprise Resource Planning",
+      "UI/UX"
+    ],
     "ideal_for": "Siswa yang tertarik menjembatani teknologi dan kebutuhan bisnis, suka analisis proses kerja, dan kolaborasi tim.",
     "red_flags": "Tidak cocok jika menghindari dokumentasi sistem, presentasi bisnis, atau dasar-dasar pemrograman.",
-    "career_prospects": ["System Analyst", "IT Product Manager", "Business Intelligence Analyst", "IT Consultant"]
+    "career_prospects": [
+      "System Analyst",
+      "IT Product Manager",
+      "Business Intelligence Analyst",
+      "IT Consultant"
+    ]
   },
   {
     "name": "Desain Komunikasi Visual (DKV)",
     "category": "Seni & Desain",
     "riasec_code": "A-E-I",
-    "key_subjects": ["Tipografi", "Desain Grafis & Branding", "Ilustrasi Digital", "UI/UX Design", "Fotografi & Videografi"],
+    "key_subjects": [
+      "Tipografi",
+      "Desain Grafis & Branding",
+      "Ilustrasi Digital",
+      "UI/UX Design",
+      "Fotografi & Videografi"
+    ],
     "ideal_for": "Siswa yang ekspresif secara visual, peka terhadap estetika, dan senang menyampaikan pesan lewat karya kreatif.",
     "red_flags": "Tidak cocok jika tidak tahan revisi berulang dari klien, deadline ketat, atau enggan menerima kritik subjektif atas karya.",
-    "career_prospects": ["UI/UX Designer", "Brand Strategist", "Art Director", "Motion Designer"]
+    "career_prospects": [
+      "UI/UX Designer",
+      "Brand Strategist",
+      "Art Director",
+      "Motion Designer"
+    ]
   },
   {
     "name": "Arsitektur",
     "category": "Desain & Rekayasa",
     "riasec_code": "A-R-I",
-    "key_subjects": ["Studio Perancangan Arsitektur", "Struktur & Konstruksi Bangunan", "Sejarah Arsitektur", "Pemodelan 3D/CAD", "Fisika Bangunan"],
+    "key_subjects": [
+      "Studio Perancangan Arsitektur",
+      "Struktur & Konstruksi Bangunan",
+      "Sejarah Arsitektur",
+      "Pemodelan 3D/CAD",
+      "Fisika Bangunan"
+    ],
     "ideal_for": "Siswa yang menggabungkan imajinasi ruang, estetika visual, dan pemahaman teknis bangunan nyata.",
     "red_flags": "Tidak cocok jika tidak siap dengan tugas studio begadang, maket fisik, revisi desain intensif, dan perhitungan struktur dasar.",
-    "career_prospects": ["Arsitek", "Urban Designer", "Interior Architect", "BIM Specialist"]
+    "career_prospects": [
+      "Arsitek",
+      "Urban Designer",
+      "Interior Architect",
+      "BIM Specialist"
+    ]
   },
   {
     "name": "Psikologi",
     "category": "Sosial & Humaniora",
     "riasec_code": "S-I-A",
-    "key_subjects": ["Psikologi Perkembangan", "Statistika Psikologi", "Psikodiagnostika", "Psikologi Klinis", "Metode Penelitian"],
+    "key_subjects": [
+      "Psikologi Perkembangan",
+      "Statistika Psikologi",
+      "Psikodiagnostika",
+      "Psikologi Klinis",
+      "Metode Penelitian"
+    ],
     "ideal_for": "Siswa yang empatik, suka mendengarkan cerita orang lain, penasaran dengan perilaku manusia, dan tekun membaca riset.",
     "red_flags": "Tidak cocok jika menghindari statistika penelitian, bacaan jurnal ilmiah yang padat, atau mudah kewalahan secara emosional.",
-    "career_prospects": ["HR People Partner", "UX Researcher", "Konselor Pendidikan", "Psikolog Klinis (dengan profesi)"]
+    "career_prospects": [
+      "HR People Partner",
+      "UX Researcher",
+      "Konselor Pendidikan",
+      "Psikolog Klinis (dengan profesi)"
+    ]
   },
   {
     "name": "Ilmu Komunikasi",
     "category": "Sosial & Media",
     "riasec_code": "A-S-E",
-    "key_subjects": ["Public Relations", "Jurnalistik & Penulisan Kreatif", "Komunikasi Massa", "Strategi Kampanye Digital", "Produksi Media"],
+    "key_subjects": [
+      "Public Relations",
+      "Jurnalistik & Penulisan Kreatif",
+      "Komunikasi Massa",
+      "Strategi Kampanye Digital",
+      "Produksi Media"
+    ],
     "ideal_for": "Siswa yang artikulatif, suka bercerita, aktif berdiskusi, dan tertarik pada media, branding, atau hubungan masyarakat.",
     "red_flags": "Tidak cocok jika sangat menghindari berbicara di depan umum, kerja cepat mengikuti tren media, atau wawancara lapangan.",
-    "career_prospects": ["Public Relations Specialist", "Content Strategist", "Media Planner", "Corporate Communications"]
+    "career_prospects": [
+      "Public Relations Specialist",
+      "Content Strategist",
+      "Media Planner",
+      "Corporate Communications"
+    ]
   },
   {
     "name": "Manajemen Bisnis",
     "category": "Ekonomi & Bisnis",
     "riasec_code": "E-C-S",
-    "key_subjects": ["Manajemen Pemasaran", "Akuntansi Manajemen", "Perilaku Organisasi", "Manajemen Keuangan", "Strategi Bisnis"],
+    "key_subjects": [
+      "Manajemen Pemasaran",
+      "Akuntansi Manajemen",
+      "Perilaku Organisasi",
+      "Manajemen Keuangan",
+      "Strategi Bisnis"
+    ],
     "ideal_for": "Siswa yang komunikatif, senang memimpin tim, tertarik membaca peluang pasar, dan nyaman mengambil keputusan.",
     "red_flags": "Tidak cocok jika sangat menghindari presentasi di depan umum, negosiasi, atau analisis laporan keuangan dasar.",
-    "career_prospects": ["Product Manager", "Business Development", "Management Trainee", "Entrepreneur"]
+    "career_prospects": [
+      "Product Manager",
+      "Business Development",
+      "Management Trainee",
+      "Entrepreneur"
+    ]
   },
   {
     "name": "Akuntansi",
     "category": "Ekonomi & Bisnis",
     "riasec_code": "C-I-E",
-    "key_subjects": ["Akuntansi Keuangan", "Audit & Asuransi", "Perpajakan", "Sistem Informasi Akuntansi", "Analisis Laporan Keuangan"],
+    "key_subjects": [
+      "Akuntansi Keuangan",
+      "Audit & Asuransi",
+      "Perpajakan",
+      "Sistem Informasi Akuntansi",
+      "Analisis Laporan Keuangan"
+    ],
     "ideal_for": "Siswa yang teliti terhadap angka, menyukai aturan yang jelas, terstruktur, dan rapi dalam mengelola data.",
     "red_flags": "Tidak cocok jika cepat bosan dengan pekerjaan detail, regulasi yang terus berubah, atau alergi terhadap angka dan spreadsheet.",
-    "career_prospects": ["Auditor", "Tax Consultant", "Financial Controller", "Corporate Finance Analyst"]
+    "career_prospects": [
+      "Auditor",
+      "Tax Consultant",
+      "Financial Controller",
+      "Corporate Finance Analyst"
+    ]
   },
   {
     "name": "Teknik Sipil",
     "category": "Teknologi & Rekayasa",
     "riasec_code": "R-I-C",
-    "key_subjects": ["Mekanika Teknik", "Struktur Beton & Baja", "Geoteknik", "Hidrologi", "Manajemen Konstruksi"],
+    "key_subjects": [
+      "Mekanika Teknik",
+      "Struktur Beton & Baja",
+      "Geoteknik",
+      "Hidrologi",
+      "Manajemen Konstruksi"
+    ],
     "ideal_for": "Siswa yang suka hal konkret di lapangan, fisika terapan, dan melihat hasil rancangan berdiri nyata.",
     "red_flags": "Tidak cocok jika menghindari fisika mekanika, kalkulus teknik, atau tidak siap dengan kondisi kerja proyek lapangan.",
-    "career_prospects": ["Structural Engineer", "Project Manager Konstruksi", "Site Engineer", "Quantity Surveyor"]
+    "career_prospects": [
+      "Structural Engineer",
+      "Project Manager Konstruksi",
+      "Site Engineer",
+      "Quantity Surveyor"
+    ]
   },
   {
     "name": "Kedokteran / Kesehatan Masyarakat",
     "category": "Kesehatan & Sains",
     "riasec_code": "I-S-R",
-    "key_subjects": ["Anatomi & Fisiologi", "Biokimia", "Farmakologi", "Epidemiologi", "Keterampilan Klinis"],
+    "key_subjects": [
+      "Anatomi & Fisiologi",
+      "Biokimia",
+      "Farmakologi",
+      "Epidemiologi",
+      "Keterampilan Klinis"
+    ],
     "ideal_for": "Siswa yang kuat di Biologi/Kimia, memiliki empati tinggi untuk menolong pasien, dan tahan belajar jangka panjang.",
     "red_flags": "Tidak cocok jika menghindari hafalan istilah medis yang masif, jadwal praktik padat, atau tidak nyaman dengan kondisi klinis.",
-    "career_prospects": ["Dokter Umum/Spesialis", "Peneliti Kesehatan", "Health Policy Analyst", "Hospital Manager"]
+    "career_prospects": [
+      "Dokter Umum/Spesialis",
+      "Peneliti Kesehatan",
+      "Health Policy Analyst",
+      "Hospital Manager"
+    ]
   },
   {
     "name": "Ilmu Hukum",
     "category": "Hukum & Kebijakan",
     "riasec_code": "E-S-C",
-    "key_subjects": ["Hukum Perdata", "Hukum Pidana", "Hukum Tata Negara", "Hukum Bisnis", "Argumentasi & Perancangan Kontrak"],
+    "key_subjects": [
+      "Hukum Perdata",
+      "Hukum Pidana",
+      "Hukum Tata Negara",
+      "Hukum Bisnis",
+      "Argumentasi & Perancangan Kontrak"
+    ],
     "ideal_for": "Siswa yang kritis, suka berdebat berbasis argumen logis, teliti membaca aturan, dan tertarik membela keadilan atau bisnis.",
     "red_flags": "Tidak cocok jika sangat membenci membaca teks regulasi panjang, hafalan pasal/doktrin, dan analisis kasus tertulis.",
-    "career_prospects": ["Corporate Lawyer", "Legal Counsel", "Notaris", "Diplomat / Analis Kebijakan"]
+    "career_prospects": [
+      "Corporate Lawyer",
+      "Legal Counsel",
+      "Notaris",
+      "Diplomat / Analis Kebijakan"
+    ]
   },
   {
     "name": "Hubungan Internasional",
     "category": "Sosial & Politik",
     "riasec_code": "E-S-A",
-    "key_subjects": ["Politik Global", "Diplomasi & Negosiasi", "Ekonomi Politik Internasional", "Hukum Internasional", "Bahasa Asing"],
+    "key_subjects": [
+      "Politik Global",
+      "Diplomasi & Negosiasi",
+      "Ekonomi Politik Internasional",
+      "Hukum Internasional",
+      "Bahasa Asing"
+    ],
     "ideal_for": "Siswa yang tertarik isu global, budaya lintas negara, negosiasi, dan fasih berkomunikasi dalam bahasa asing.",
     "red_flags": "Tidak cocok jika menghindari membaca berita/jurnal politik global dalam bahasa Inggris dan menulis esai analisis panjang.",
-    "career_prospects": ["Diplomat", "International NGO Specialist", "Global Trade Analyst", "Policy Researcher"]
+    "career_prospects": [
+      "Diplomat",
+      "International NGO Specialist",
+      "Global Trade Analyst",
+      "Policy Researcher"
+    ]
+  },
+  {
+    "name": "Teknik Elektro",
+    "category": "Teknologi & Rekayasa",
+    "riasec_code": "R-I-C",
+    "key_subjects": [
+      "Dasar teori dan praktik",
+      "Metode penelitian",
+      "Proyek bidang",
+      "Komunikasi profesional",
+      "Etika profesi"
+    ],
+    "ideal_for": "Siswa yang tertarik pada bidang Teknik Elektro dan senang mengembangkan kemampuan melalui teori serta praktik.",
+    "red_flags": "Tidak cocok jika menghindari tugas bidang Teknik Elektro, latihan rutin, dan evaluasi proyek.",
+    "career_prospects": [
+      "Teknik Elektro Profesional",
+      "Researcher",
+      "Consultant",
+      "Project Specialist"
+    ]
+  },
+  {
+    "name": "Teknik Mesin",
+    "category": "Teknologi & Rekayasa",
+    "riasec_code": "R-I-C",
+    "key_subjects": [
+      "Dasar teori dan praktik",
+      "Metode penelitian",
+      "Proyek bidang",
+      "Komunikasi profesional",
+      "Etika profesi"
+    ],
+    "ideal_for": "Siswa yang tertarik pada bidang Teknik Mesin dan senang mengembangkan kemampuan melalui teori serta praktik.",
+    "red_flags": "Tidak cocok jika menghindari tugas bidang Teknik Mesin, latihan rutin, dan evaluasi proyek.",
+    "career_prospects": [
+      "Teknik Mesin Profesional",
+      "Researcher",
+      "Consultant",
+      "Project Specialist"
+    ]
+  },
+  {
+    "name": "Teknik Industri",
+    "category": "Teknologi & Rekayasa",
+    "riasec_code": "I-E-C",
+    "key_subjects": [
+      "Dasar teori dan praktik",
+      "Metode penelitian",
+      "Proyek bidang",
+      "Komunikasi profesional",
+      "Etika profesi"
+    ],
+    "ideal_for": "Siswa yang tertarik pada bidang Teknik Industri dan senang mengembangkan kemampuan melalui teori serta praktik.",
+    "red_flags": "Tidak cocok jika menghindari tugas bidang Teknik Industri, latihan rutin, dan evaluasi proyek.",
+    "career_prospects": [
+      "Teknik Industri Profesional",
+      "Researcher",
+      "Consultant",
+      "Project Specialist"
+    ]
+  },
+  {
+    "name": "Teknik Kimia",
+    "category": "Teknologi & Rekayasa",
+    "riasec_code": "I-R-C",
+    "key_subjects": [
+      "Dasar teori dan praktik",
+      "Metode penelitian",
+      "Proyek bidang",
+      "Komunikasi profesional",
+      "Etika profesi"
+    ],
+    "ideal_for": "Siswa yang tertarik pada bidang Teknik Kimia dan senang mengembangkan kemampuan melalui teori serta praktik.",
+    "red_flags": "Tidak cocok jika menghindari tugas bidang Teknik Kimia, latihan rutin, dan evaluasi proyek.",
+    "career_prospects": [
+      "Teknik Kimia Profesional",
+      "Researcher",
+      "Consultant",
+      "Project Specialist"
+    ]
+  },
+  {
+    "name": "Teknik Lingkungan",
+    "category": "Teknologi & Rekayasa",
+    "riasec_code": "I-R-S",
+    "key_subjects": [
+      "Dasar teori dan praktik",
+      "Metode penelitian",
+      "Proyek bidang",
+      "Komunikasi profesional",
+      "Etika profesi"
+    ],
+    "ideal_for": "Siswa yang tertarik pada bidang Teknik Lingkungan dan senang mengembangkan kemampuan melalui teori serta praktik.",
+    "red_flags": "Tidak cocok jika menghindari tugas bidang Teknik Lingkungan, latihan rutin, dan evaluasi proyek.",
+    "career_prospects": [
+      "Teknik Lingkungan Profesional",
+      "Researcher",
+      "Consultant",
+      "Project Specialist"
+    ]
+  },
+  {
+    "name": "Teknik Geologi",
+    "category": "Teknologi & Rekayasa",
+    "riasec_code": "R-I",
+    "key_subjects": [
+      "Dasar teori dan praktik",
+      "Metode penelitian",
+      "Proyek bidang",
+      "Komunikasi profesional",
+      "Etika profesi"
+    ],
+    "ideal_for": "Siswa yang tertarik pada bidang Teknik Geologi dan senang mengembangkan kemampuan melalui teori serta praktik.",
+    "red_flags": "Tidak cocok jika menghindari tugas bidang Teknik Geologi, latihan rutin, dan evaluasi proyek.",
+    "career_prospects": [
+      "Teknik Geologi Profesional",
+      "Researcher",
+      "Consultant",
+      "Project Specialist"
+    ]
+  },
+  {
+    "name": "Teknik Perkapalan",
+    "category": "Teknologi & Rekayasa",
+    "riasec_code": "R-I-C",
+    "key_subjects": [
+      "Dasar teori dan praktik",
+      "Metode penelitian",
+      "Proyek bidang",
+      "Komunikasi profesional",
+      "Etika profesi"
+    ],
+    "ideal_for": "Siswa yang tertarik pada bidang Teknik Perkapalan dan senang mengembangkan kemampuan melalui teori serta praktik.",
+    "red_flags": "Tidak cocok jika menghindari tugas bidang Teknik Perkapalan, latihan rutin, dan evaluasi proyek.",
+    "career_prospects": [
+      "Teknik Perkapalan Profesional",
+      "Researcher",
+      "Consultant",
+      "Project Specialist"
+    ]
+  },
+  {
+    "name": "Teknik Penerbangan",
+    "category": "Teknologi & Rekayasa",
+    "riasec_code": "I-R-C",
+    "key_subjects": [
+      "Dasar teori dan praktik",
+      "Metode penelitian",
+      "Proyek bidang",
+      "Komunikasi profesional",
+      "Etika profesi"
+    ],
+    "ideal_for": "Siswa yang tertarik pada bidang Teknik Penerbangan dan senang mengembangkan kemampuan melalui teori serta praktik.",
+    "red_flags": "Tidak cocok jika menghindari tugas bidang Teknik Penerbangan, latihan rutin, dan evaluasi proyek.",
+    "career_prospects": [
+      "Teknik Penerbangan Profesional",
+      "Researcher",
+      "Consultant",
+      "Project Specialist"
+    ]
+  },
+  {
+    "name": "Teknik Kelautan",
+    "category": "Teknologi & Rekayasa",
+    "riasec_code": "R-I",
+    "key_subjects": [
+      "Dasar teori dan praktik",
+      "Metode penelitian",
+      "Proyek bidang",
+      "Komunikasi profesional",
+      "Etika profesi"
+    ],
+    "ideal_for": "Siswa yang tertarik pada bidang Teknik Kelautan dan senang mengembangkan kemampuan melalui teori serta praktik.",
+    "red_flags": "Tidak cocok jika menghindari tugas bidang Teknik Kelautan, latihan rutin, dan evaluasi proyek.",
+    "career_prospects": [
+      "Teknik Kelautan Profesional",
+      "Researcher",
+      "Consultant",
+      "Project Specialist"
+    ]
+  },
+  {
+    "name": "Teknik Material",
+    "category": "Teknologi & Rekayasa",
+    "riasec_code": "I-R-C",
+    "key_subjects": [
+      "Dasar teori dan praktik",
+      "Metode penelitian",
+      "Proyek bidang",
+      "Komunikasi profesional",
+      "Etika profesi"
+    ],
+    "ideal_for": "Siswa yang tertarik pada bidang Teknik Material dan senang mengembangkan kemampuan melalui teori serta praktik.",
+    "red_flags": "Tidak cocok jika menghindari tugas bidang Teknik Material, latihan rutin, dan evaluasi proyek.",
+    "career_prospects": [
+      "Teknik Material Profesional",
+      "Researcher",
+      "Consultant",
+      "Project Specialist"
+    ]
+  },
+  {
+    "name": "Matematika",
+    "category": "Sains & Matematika",
+    "riasec_code": "I-C",
+    "key_subjects": [
+      "Dasar teori dan praktik",
+      "Metode penelitian",
+      "Proyek bidang",
+      "Komunikasi profesional",
+      "Etika profesi"
+    ],
+    "ideal_for": "Siswa yang tertarik pada bidang Matematika dan senang mengembangkan kemampuan melalui teori serta praktik.",
+    "red_flags": "Tidak cocok jika menghindari tugas bidang Matematika, latihan rutin, dan evaluasi proyek.",
+    "career_prospects": [
+      "Matematika Profesional",
+      "Researcher",
+      "Consultant",
+      "Project Specialist"
+    ]
+  },
+  {
+    "name": "Fisika",
+    "category": "Sains & Matematika",
+    "riasec_code": "I-R",
+    "key_subjects": [
+      "Dasar teori dan praktik",
+      "Metode penelitian",
+      "Proyek bidang",
+      "Komunikasi profesional",
+      "Etika profesi"
+    ],
+    "ideal_for": "Siswa yang tertarik pada bidang Fisika dan senang mengembangkan kemampuan melalui teori serta praktik.",
+    "red_flags": "Tidak cocok jika menghindari tugas bidang Fisika, latihan rutin, dan evaluasi proyek.",
+    "career_prospects": [
+      "Fisika Profesional",
+      "Researcher",
+      "Consultant",
+      "Project Specialist"
+    ]
+  },
+  {
+    "name": "Kimia",
+    "category": "Sains & Matematika",
+    "riasec_code": "I-R",
+    "key_subjects": [
+      "Dasar teori dan praktik",
+      "Metode penelitian",
+      "Proyek bidang",
+      "Komunikasi profesional",
+      "Etika profesi"
+    ],
+    "ideal_for": "Siswa yang tertarik pada bidang Kimia dan senang mengembangkan kemampuan melalui teori serta praktik.",
+    "red_flags": "Tidak cocok jika menghindari tugas bidang Kimia, latihan rutin, dan evaluasi proyek.",
+    "career_prospects": [
+      "Kimia Profesional",
+      "Researcher",
+      "Consultant",
+      "Project Specialist"
+    ]
+  },
+  {
+    "name": "Biologi",
+    "category": "Sains & Matematika",
+    "riasec_code": "I-S",
+    "key_subjects": [
+      "Dasar teori dan praktik",
+      "Metode penelitian",
+      "Proyek bidang",
+      "Komunikasi profesional",
+      "Etika profesi"
+    ],
+    "ideal_for": "Siswa yang tertarik pada bidang Biologi dan senang mengembangkan kemampuan melalui teori serta praktik.",
+    "red_flags": "Tidak cocok jika menghindari tugas bidang Biologi, latihan rutin, dan evaluasi proyek.",
+    "career_prospects": [
+      "Biologi Profesional",
+      "Researcher",
+      "Consultant",
+      "Project Specialist"
+    ]
+  },
+  {
+    "name": "Statistika",
+    "category": "Sains & Matematika",
+    "riasec_code": "I-C",
+    "key_subjects": [
+      "Dasar teori dan praktik",
+      "Metode penelitian",
+      "Proyek bidang",
+      "Komunikasi profesional",
+      "Etika profesi"
+    ],
+    "ideal_for": "Siswa yang tertarik pada bidang Statistika dan senang mengembangkan kemampuan melalui teori serta praktik.",
+    "red_flags": "Tidak cocok jika menghindari tugas bidang Statistika, latihan rutin, dan evaluasi proyek.",
+    "career_prospects": [
+      "Statistika Profesional",
+      "Researcher",
+      "Consultant",
+      "Project Specialist"
+    ]
+  },
+  {
+    "name": "Farmasi",
+    "category": "Kesehatan & Sains",
+    "riasec_code": "I-S-C",
+    "key_subjects": [
+      "Dasar teori dan praktik",
+      "Metode penelitian",
+      "Proyek bidang",
+      "Komunikasi profesional",
+      "Etika profesi"
+    ],
+    "ideal_for": "Siswa yang tertarik pada bidang Farmasi dan senang mengembangkan kemampuan melalui teori serta praktik.",
+    "red_flags": "Tidak cocok jika menghindari tugas bidang Farmasi, latihan rutin, dan evaluasi proyek.",
+    "career_prospects": [
+      "Farmasi Profesional",
+      "Researcher",
+      "Consultant",
+      "Project Specialist"
+    ]
+  },
+  {
+    "name": "Keperawatan",
+    "category": "Kesehatan & Sains",
+    "riasec_code": "S-I",
+    "key_subjects": [
+      "Dasar teori dan praktik",
+      "Metode penelitian",
+      "Proyek bidang",
+      "Komunikasi profesional",
+      "Etika profesi"
+    ],
+    "ideal_for": "Siswa yang tertarik pada bidang Keperawatan dan senang mengembangkan kemampuan melalui teori serta praktik.",
+    "red_flags": "Tidak cocok jika menghindari tugas bidang Keperawatan, latihan rutin, dan evaluasi proyek.",
+    "career_prospects": [
+      "Keperawatan Profesional",
+      "Researcher",
+      "Consultant",
+      "Project Specialist"
+    ]
+  },
+  {
+    "name": "Gizi",
+    "category": "Kesehatan & Sains",
+    "riasec_code": "I-S",
+    "key_subjects": [
+      "Dasar teori dan praktik",
+      "Metode penelitian",
+      "Proyek bidang",
+      "Komunikasi profesional",
+      "Etika profesi"
+    ],
+    "ideal_for": "Siswa yang tertarik pada bidang Gizi dan senang mengembangkan kemampuan melalui teori serta praktik.",
+    "red_flags": "Tidak cocok jika menghindari tugas bidang Gizi, latihan rutin, dan evaluasi proyek.",
+    "career_prospects": [
+      "Gizi Profesional",
+      "Researcher",
+      "Consultant",
+      "Project Specialist"
+    ]
+  },
+  {
+    "name": "Kesehatan Masyarakat",
+    "category": "Kesehatan & Sains",
+    "riasec_code": "S-I-E",
+    "key_subjects": [
+      "Dasar teori dan praktik",
+      "Metode penelitian",
+      "Proyek bidang",
+      "Komunikasi profesional",
+      "Etika profesi"
+    ],
+    "ideal_for": "Siswa yang tertarik pada bidang Kesehatan Masyarakat dan senang mengembangkan kemampuan melalui teori serta praktik.",
+    "red_flags": "Tidak cocok jika menghindari tugas bidang Kesehatan Masyarakat, latihan rutin, dan evaluasi proyek.",
+    "career_prospects": [
+      "Kesehatan Masyarakat Profesional",
+      "Researcher",
+      "Consultant",
+      "Project Specialist"
+    ]
+  },
+  {
+    "name": "Kedokteran Gigi",
+    "category": "Kesehatan & Sains",
+    "riasec_code": "I-R-S",
+    "key_subjects": [
+      "Dasar teori dan praktik",
+      "Metode penelitian",
+      "Proyek bidang",
+      "Komunikasi profesional",
+      "Etika profesi"
+    ],
+    "ideal_for": "Siswa yang tertarik pada bidang Kedokteran Gigi dan senang mengembangkan kemampuan melalui teori serta praktik.",
+    "red_flags": "Tidak cocok jika menghindari tugas bidang Kedokteran Gigi, latihan rutin, dan evaluasi proyek.",
+    "career_prospects": [
+      "Kedokteran Gigi Profesional",
+      "Researcher",
+      "Consultant",
+      "Project Specialist"
+    ]
+  },
+  {
+    "name": "Pendidikan Dokter Hewan",
+    "category": "Kesehatan & Sains",
+    "riasec_code": "I-S-R",
+    "key_subjects": [
+      "Dasar teori dan praktik",
+      "Metode penelitian",
+      "Proyek bidang",
+      "Komunikasi profesional",
+      "Etika profesi"
+    ],
+    "ideal_for": "Siswa yang tertarik pada bidang Pendidikan Dokter Hewan dan senang mengembangkan kemampuan melalui teori serta praktik.",
+    "red_flags": "Tidak cocok jika menghindari tugas bidang Pendidikan Dokter Hewan, latihan rutin, dan evaluasi proyek.",
+    "career_prospects": [
+      "Pendidikan Dokter Hewan Profesional",
+      "Researcher",
+      "Consultant",
+      "Project Specialist"
+    ]
+  },
+  {
+    "name": "Pendidikan Guru Sekolah Dasar",
+    "category": "Pendidikan & Sosial",
+    "riasec_code": "S-E-A",
+    "key_subjects": [
+      "Dasar teori dan praktik",
+      "Metode penelitian",
+      "Proyek bidang",
+      "Komunikasi profesional",
+      "Etika profesi"
+    ],
+    "ideal_for": "Siswa yang tertarik pada bidang Pendidikan Guru Sekolah Dasar dan senang mengembangkan kemampuan melalui teori serta praktik.",
+    "red_flags": "Tidak cocok jika menghindari tugas bidang Pendidikan Guru Sekolah Dasar, latihan rutin, dan evaluasi proyek.",
+    "career_prospects": [
+      "Pendidikan Guru Sekolah Dasar Profesional",
+      "Researcher",
+      "Consultant",
+      "Project Specialist"
+    ]
+  },
+  {
+    "name": "Pendidikan Bahasa Inggris",
+    "category": "Pendidikan & Bahasa",
+    "riasec_code": "S-A-E",
+    "key_subjects": [
+      "Dasar teori dan praktik",
+      "Metode penelitian",
+      "Proyek bidang",
+      "Komunikasi profesional",
+      "Etika profesi"
+    ],
+    "ideal_for": "Siswa yang tertarik pada bidang Pendidikan Bahasa Inggris dan senang mengembangkan kemampuan melalui teori serta praktik.",
+    "red_flags": "Tidak cocok jika menghindari tugas bidang Pendidikan Bahasa Inggris, latihan rutin, dan evaluasi proyek.",
+    "career_prospects": [
+      "Pendidikan Bahasa Inggris Profesional",
+      "Researcher",
+      "Consultant",
+      "Project Specialist"
+    ]
+  },
+  {
+    "name": "Sastra Indonesia",
+    "category": "Bahasa & Humaniora",
+    "riasec_code": "A-S",
+    "key_subjects": [
+      "Dasar teori dan praktik",
+      "Metode penelitian",
+      "Proyek bidang",
+      "Komunikasi profesional",
+      "Etika profesi"
+    ],
+    "ideal_for": "Siswa yang tertarik pada bidang Sastra Indonesia dan senang mengembangkan kemampuan melalui teori serta praktik.",
+    "red_flags": "Tidak cocok jika menghindari tugas bidang Sastra Indonesia, latihan rutin, dan evaluasi proyek.",
+    "career_prospects": [
+      "Sastra Indonesia Profesional",
+      "Researcher",
+      "Consultant",
+      "Project Specialist"
+    ]
+  },
+  {
+    "name": "Sastra Inggris",
+    "category": "Bahasa & Humaniora",
+    "riasec_code": "A-S-I",
+    "key_subjects": [
+      "Dasar teori dan praktik",
+      "Metode penelitian",
+      "Proyek bidang",
+      "Komunikasi profesional",
+      "Etika profesi"
+    ],
+    "ideal_for": "Siswa yang tertarik pada bidang Sastra Inggris dan senang mengembangkan kemampuan melalui teori serta praktik.",
+    "red_flags": "Tidak cocok jika menghindari tugas bidang Sastra Inggris, latihan rutin, dan evaluasi proyek.",
+    "career_prospects": [
+      "Sastra Inggris Profesional",
+      "Researcher",
+      "Consultant",
+      "Project Specialist"
+    ]
+  },
+  {
+    "name": "Bahasa Jepang",
+    "category": "Bahasa & Humaniora",
+    "riasec_code": "A-S",
+    "key_subjects": [
+      "Dasar teori dan praktik",
+      "Metode penelitian",
+      "Proyek bidang",
+      "Komunikasi profesional",
+      "Etika profesi"
+    ],
+    "ideal_for": "Siswa yang tertarik pada bidang Bahasa Jepang dan senang mengembangkan kemampuan melalui teori serta praktik.",
+    "red_flags": "Tidak cocok jika menghindari tugas bidang Bahasa Jepang, latihan rutin, dan evaluasi proyek.",
+    "career_prospects": [
+      "Bahasa Jepang Profesional",
+      "Researcher",
+      "Consultant",
+      "Project Specialist"
+    ]
+  },
+  {
+    "name": "Ilmu Sejarah",
+    "category": "Sosial & Humaniora",
+    "riasec_code": "I-A-S",
+    "key_subjects": [
+      "Dasar teori dan praktik",
+      "Metode penelitian",
+      "Proyek bidang",
+      "Komunikasi profesional",
+      "Etika profesi"
+    ],
+    "ideal_for": "Siswa yang tertarik pada bidang Ilmu Sejarah dan senang mengembangkan kemampuan melalui teori serta praktik.",
+    "red_flags": "Tidak cocok jika menghindari tugas bidang Ilmu Sejarah, latihan rutin, dan evaluasi proyek.",
+    "career_prospects": [
+      "Ilmu Sejarah Profesional",
+      "Researcher",
+      "Consultant",
+      "Project Specialist"
+    ]
+  },
+  {
+    "name": "Sosiologi",
+    "category": "Sosial & Humaniora",
+    "riasec_code": "S-I",
+    "key_subjects": [
+      "Dasar teori dan praktik",
+      "Metode penelitian",
+      "Proyek bidang",
+      "Komunikasi profesional",
+      "Etika profesi"
+    ],
+    "ideal_for": "Siswa yang tertarik pada bidang Sosiologi dan senang mengembangkan kemampuan melalui teori serta praktik.",
+    "red_flags": "Tidak cocok jika menghindari tugas bidang Sosiologi, latihan rutin, dan evaluasi proyek.",
+    "career_prospects": [
+      "Sosiologi Profesional",
+      "Researcher",
+      "Consultant",
+      "Project Specialist"
+    ]
+  },
+  {
+    "name": "Antropologi",
+    "category": "Sosial & Humaniora",
+    "riasec_code": "S-I-A",
+    "key_subjects": [
+      "Dasar teori dan praktik",
+      "Metode penelitian",
+      "Proyek bidang",
+      "Komunikasi profesional",
+      "Etika profesi"
+    ],
+    "ideal_for": "Siswa yang tertarik pada bidang Antropologi dan senang mengembangkan kemampuan melalui teori serta praktik.",
+    "red_flags": "Tidak cocok jika menghindari tugas bidang Antropologi, latihan rutin, dan evaluasi proyek.",
+    "career_prospects": [
+      "Antropologi Profesional",
+      "Researcher",
+      "Consultant",
+      "Project Specialist"
+    ]
+  },
+  {
+    "name": "Ilmu Politik",
+    "category": "Sosial & Humaniora",
+    "riasec_code": "E-S-I",
+    "key_subjects": [
+      "Dasar teori dan praktik",
+      "Metode penelitian",
+      "Proyek bidang",
+      "Komunikasi profesional",
+      "Etika profesi"
+    ],
+    "ideal_for": "Siswa yang tertarik pada bidang Ilmu Politik dan senang mengembangkan kemampuan melalui teori serta praktik.",
+    "red_flags": "Tidak cocok jika menghindari tugas bidang Ilmu Politik, latihan rutin, dan evaluasi proyek.",
+    "career_prospects": [
+      "Ilmu Politik Profesional",
+      "Researcher",
+      "Consultant",
+      "Project Specialist"
+    ]
+  },
+  {
+    "name": "Administrasi Publik",
+    "category": "Sosial & Politik",
+    "riasec_code": "E-S-C",
+    "key_subjects": [
+      "Dasar teori dan praktik",
+      "Metode penelitian",
+      "Proyek bidang",
+      "Komunikasi profesional",
+      "Etika profesi"
+    ],
+    "ideal_for": "Siswa yang tertarik pada bidang Administrasi Publik dan senang mengembangkan kemampuan melalui teori serta praktik.",
+    "red_flags": "Tidak cocok jika menghindari tugas bidang Administrasi Publik, latihan rutin, dan evaluasi proyek.",
+    "career_prospects": [
+      "Administrasi Publik Profesional",
+      "Researcher",
+      "Consultant",
+      "Project Specialist"
+    ]
+  },
+  {
+    "name": "Ilmu Perpustakaan",
+    "category": "Sosial & Humaniora",
+    "riasec_code": "C-S-I",
+    "key_subjects": [
+      "Dasar teori dan praktik",
+      "Metode penelitian",
+      "Proyek bidang",
+      "Komunikasi profesional",
+      "Etika profesi"
+    ],
+    "ideal_for": "Siswa yang tertarik pada bidang Ilmu Perpustakaan dan senang mengembangkan kemampuan melalui teori serta praktik.",
+    "red_flags": "Tidak cocok jika menghindari tugas bidang Ilmu Perpustakaan, latihan rutin, dan evaluasi proyek.",
+    "career_prospects": [
+      "Ilmu Perpustakaan Profesional",
+      "Researcher",
+      "Consultant",
+      "Project Specialist"
+    ]
+  },
+  {
+    "name": "Ekonomi",
+    "category": "Ekonomi & Bisnis",
+    "riasec_code": "I-E-C",
+    "key_subjects": [
+      "Dasar teori dan praktik",
+      "Metode penelitian",
+      "Proyek bidang",
+      "Komunikasi profesional",
+      "Etika profesi"
+    ],
+    "ideal_for": "Siswa yang tertarik pada bidang Ekonomi dan senang mengembangkan kemampuan melalui teori serta praktik.",
+    "red_flags": "Tidak cocok jika menghindari tugas bidang Ekonomi, latihan rutin, dan evaluasi proyek.",
+    "career_prospects": [
+      "Ekonomi Profesional",
+      "Researcher",
+      "Consultant",
+      "Project Specialist"
+    ]
+  },
+  {
+    "name": "Ekonomi Syariah",
+    "category": "Ekonomi & Bisnis",
+    "riasec_code": "I-E-S",
+    "key_subjects": [
+      "Dasar teori dan praktik",
+      "Metode penelitian",
+      "Proyek bidang",
+      "Komunikasi profesional",
+      "Etika profesi"
+    ],
+    "ideal_for": "Siswa yang tertarik pada bidang Ekonomi Syariah dan senang mengembangkan kemampuan melalui teori serta praktik.",
+    "red_flags": "Tidak cocok jika menghindari tugas bidang Ekonomi Syariah, latihan rutin, dan evaluasi proyek.",
+    "career_prospects": [
+      "Ekonomi Syariah Profesional",
+      "Researcher",
+      "Consultant",
+      "Project Specialist"
+    ]
+  },
+  {
+    "name": "Perbankan",
+    "category": "Ekonomi & Bisnis",
+    "riasec_code": "E-C-I",
+    "key_subjects": [
+      "Dasar teori dan praktik",
+      "Metode penelitian",
+      "Proyek bidang",
+      "Komunikasi profesional",
+      "Etika profesi"
+    ],
+    "ideal_for": "Siswa yang tertarik pada bidang Perbankan dan senang mengembangkan kemampuan melalui teori serta praktik.",
+    "red_flags": "Tidak cocok jika menghindari tugas bidang Perbankan, latihan rutin, dan evaluasi proyek.",
+    "career_prospects": [
+      "Perbankan Profesional",
+      "Researcher",
+      "Consultant",
+      "Project Specialist"
+    ]
+  },
+  {
+    "name": "Kewirausahaan",
+    "category": "Ekonomi & Bisnis",
+    "riasec_code": "E-A-S",
+    "key_subjects": [
+      "Dasar teori dan praktik",
+      "Metode penelitian",
+      "Proyek bidang",
+      "Komunikasi profesional",
+      "Etika profesi"
+    ],
+    "ideal_for": "Siswa yang tertarik pada bidang Kewirausahaan dan senang mengembangkan kemampuan melalui teori serta praktik.",
+    "red_flags": "Tidak cocok jika menghindari tugas bidang Kewirausahaan, latihan rutin, dan evaluasi proyek.",
+    "career_prospects": [
+      "Kewirausahaan Profesional",
+      "Researcher",
+      "Consultant",
+      "Project Specialist"
+    ]
+  },
+  {
+    "name": "Desain Interior",
+    "category": "Seni & Desain",
+    "riasec_code": "A-R-E",
+    "key_subjects": [
+      "Dasar teori dan praktik",
+      "Metode penelitian",
+      "Proyek bidang",
+      "Komunikasi profesional",
+      "Etika profesi"
+    ],
+    "ideal_for": "Siswa yang tertarik pada bidang Desain Interior dan senang mengembangkan kemampuan melalui teori serta praktik.",
+    "red_flags": "Tidak cocok jika menghindari tugas bidang Desain Interior, latihan rutin, dan evaluasi proyek.",
+    "career_prospects": [
+      "Desain Interior Profesional",
+      "Researcher",
+      "Consultant",
+      "Project Specialist"
+    ]
+  },
+  {
+    "name": "Film dan Televisi",
+    "category": "Seni & Media",
+    "riasec_code": "A-S-E",
+    "key_subjects": [
+      "Dasar teori dan praktik",
+      "Metode penelitian",
+      "Proyek bidang",
+      "Komunikasi profesional",
+      "Etika profesi"
+    ],
+    "ideal_for": "Siswa yang tertarik pada bidang Film dan Televisi dan senang mengembangkan kemampuan melalui teori serta praktik.",
+    "red_flags": "Tidak cocok jika menghindari tugas bidang Film dan Televisi, latihan rutin, dan evaluasi proyek.",
+    "career_prospects": [
+      "Film dan Televisi Profesional",
+      "Researcher",
+      "Consultant",
+      "Project Specialist"
+    ]
   }
 ]
